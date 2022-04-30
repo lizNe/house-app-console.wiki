@@ -13,7 +13,7 @@ for the user to successfully save all houses and safely load these properties af
 The purpose of this app to use the CRUD system along with additional functionality, persistence, utility Classes, dependencies, testing and plugins to show our capability in using these appraoches, for a better understanding of how to create our own functional application and to successfully use appropiate dependencies, plugins, code coverage,  Scanner utils and Loggers in order to successfully complete this project.All of this program is written in the programming language Kotlin using Gradle building tools and testing will be carried out on the entire program using assertations and annonations to ensure there is no bugs or errors in our coding of the app throughout.
 
 <img src="https://user-images.githubusercontent.com/78036222/166122246-b6dd1080-f9e2-441e-a0ba-477349447215.gif" width="400"/>
-<img src="https://user-images.githubusercontent.com/78036222/166122433-e04824ec-06ec-41b5-9897-80777a2c10b4.gif" align="right" width="400" height="270"/> 
+<img src="https://user-images.githubusercontent.com/78036222/166122433-e04824ec-06ec-41b5-9897-80777a2c10b4.gif" align="right" width="400" height="220"/> 
 
 <br>
 <br>
