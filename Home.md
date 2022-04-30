@@ -1,6 +1,6 @@
 # Welcome to the Housing Agent App Wiki
 
-<img src="https://user-images.githubusercontent.com/78036222/166122147-22f6b124-558a-4e6d-b300-821f57b6ae8b.gif" align="right" height="300"/>
+<img src="https://user-images.githubusercontent.com/78036222/166122147-22f6b124-558a-4e6d-b300-821f57b6ae8b.gif" align="right" height="320"/>
 
 ## What is this app About ? ##
 This Housing app is a small interactive house agenting program that allows users to create and store mulitple houses and properties in the system. The user can choose from the option menu to add, delete, update, search, archive and list all houses currently stored in the system if any. The houses/properties will be displayed to the user on the screen in a friendly, readable format. These properties/houses will have a save and load option
